@@ -1,0 +1,4 @@
+-- secessionist (an entity wanting another entity to secede from a third entity)
+-- xenophobe
+-- Democrat
+-- nationalist
